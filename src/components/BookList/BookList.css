@@ -1,0 +1,21 @@
+.render-loader{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+}
+
+.search-input{
+    display: flex;
+    justify-content: end;
+    padding: 20px;
+}
+
+.search-books{
+    height: 40px;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid #8b8b8b;
+    padding: 5px;
+
+}

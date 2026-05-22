@@ -1,0 +1,44 @@
+.cart-content{
+    padding: 20px;
+}
+
+.cart-content h1{
+    padding: 30px 0 ;
+}
+
+.no-image{
+    width: 100%;
+    text-align: center;
+}
+
+.no-image h2{
+    font-family: roboto;
+    margin: 5px;
+}
+
+
+.no-image p{
+    font-size: 18px;
+    margin: 10px;
+}
+
+
+.no-cart-image{
+    height: 350px;
+    width: 350px;
+}
+
+.no-books {
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    background-color: #1c54c5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.no-books:hover{
+    background-color: #093285;
+}

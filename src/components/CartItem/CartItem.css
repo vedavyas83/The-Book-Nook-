@@ -1,0 +1,27 @@
+.cart-items{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    border: solid 1px gray;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.cart-items img{
+    height: 100px;
+    width: 75px;
+}
+
+.quantity-count{
+    display: flex;
+    font-size: 24px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    gap: 10px;
+    border: 1px solid rgb(151, 151, 151);
+    border-radius: 100px;
+    width: 70px;
+}

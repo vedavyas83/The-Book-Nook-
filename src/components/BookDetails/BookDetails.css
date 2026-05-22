@@ -1,0 +1,119 @@
+.details-container{
+    display: flex;
+    font-family: 'Vonca Light', Vonca;
+    padding: 20px;
+}
+
+.detail-card{
+    display: flex;
+}
+
+.detail-card-image{
+    height: 500px;
+    width: 350px;
+    padding: 20px;
+}
+
+.detail-card-text h1{
+    font-size: 50px;
+}
+
+.detail-book-info{
+    padding: 20px;
+}
+
+.detail-book-info *{
+   margin-top: 10px;
+}
+
+.detail-card-text p{
+    color: green;
+    font-size: 40px;
+    font-family: roboto;
+}
+
+.img-container{
+    width: 400px;
+    height: 500px;
+    box-shadow:1.95px 1.95px 2.6px rgba(0, 0, 0, 0.15);
+    
+}
+
+.detail-stars-count{
+    font-size: 20px;
+    color: gold;
+}
+
+.detail-search-books{
+    height: 40px;
+    width: 60%;
+    padding-left: 40px;
+    border: 2px solid rgb(135, 135, 135);
+    border-radius: 10px;
+    position: relative;
+}
+
+.detail-search-books:focus{
+    border: 2px solid rgb(234, 0, 0);
+}
+
+.detail-search{
+    padding-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Ci-Search{
+    position: absolute;
+    color: rgb(135, 135, 135);
+    left: 306px;
+    font-size: 35px;
+    z-index: 1;
+}
+
+.detail-button-icons button {
+    display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  height: 50px;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 150px;
+  border: none;
+  cursor: pointer;
+  background-color: #b9dae0;
+  color: rgb(13, 87, 13);
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.detail-button-icons{
+    display: flex;
+    align-items: center;
+}
+
+.detail-button-icons span{
+    display: flex;
+}
+
+.detail-icons-bg{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.book-quantity{
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 3px;
+    border: 1px solid gray;
+    width: 80px;
+    border-radius: 100px;
+    cursor: pointer;
+
+}

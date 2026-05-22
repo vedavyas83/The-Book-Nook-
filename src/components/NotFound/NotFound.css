@@ -1,0 +1,20 @@
+.not-found{
+    width: 100%;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.not-found-image{
+    height: 350px;
+    width: 350px;
+}
+
+.not-found h1{
+    font-size: 24px;
+    font-family:roboto;
+    color: gray;
+}
+
+.not-found h1 span{
+    font-size: 36px;
+}

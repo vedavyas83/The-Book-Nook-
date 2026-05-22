@@ -1,0 +1,78 @@
+.banner{
+    /* background-image: url("https://i.pinimg.com/736x/e2/59/7c/e2597c215d0745005ebe7dd072aae64d.jpg"); */
+    height: 80%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    padding-top: 60px;
+}
+
+.for-fixed{
+    position: sticky;
+}
+
+.banner-text{
+    width: 50vw;
+}
+
+.banner-text h1{
+    font-size: 100px;
+    font-weight: 500;
+    color: #021a54;
+    font-family: Jember Sketch Regular;
+}
+
+.offer{
+    font-size: 25px;
+    font-weight: 100 ;
+    color: #ff0000;
+    font-family: Breathing Personal Use Only Regular;
+    position: absolute;
+    top: 155px;
+}
+
+.home{
+    background-color: #AACDDC;
+    box-sizing: content-box;
+    /* background-image: url("https://i.pinimg.com/1200x/ff/09/fc/ff09fcccfe48d353d57b537392d17e44.jpg"); */
+}
+
+.banner-text button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e63946;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    border-width: 0px;
+    width: 150px;
+    height: 40px;
+     transition: transform 0.5s ease;
+}
+
+.banner-text button:hover{
+    background-color: #36c7bb;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #36c7bb;
+}
+
+.banner-image{
+    width: 100%;
+    height: 500px;
+    position: relative;
+    left: 20px;
+    top: 31px;
+    box-sizing: content-box;
+    display: block;
+    margin: auto;
+}
+
+.book-desc{
+    color: #434343;
+    font-family: Roboto;
+    margin-top: 20px;
+}

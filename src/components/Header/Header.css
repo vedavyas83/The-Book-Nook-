@@ -1,0 +1,123 @@
+.logo-container{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    padding: 20px;
+    background-color: #021A54;
+    border-top-right-radius: 100px;
+}
+
+.logo-container img{
+    height: 80px;
+    width: 90px;
+
+}
+
+.logo-container p{
+    font-size: 30px;
+    font-weight: 300;
+    color: white;
+    font-family: Harrington Regular;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #576A8F;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style-type: none;
+}
+
+.nav-links li{
+    padding: 0px 20px;
+    font-size: 20px;
+    font-weight: 500;
+    text-decoration: none;
+
+}
+
+/* .nav-links li:hover{
+    background-color: #36c7bb;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #36c7bb;
+    border-radius: 50px;
+    width: min-content;
+} */
+
+.nav-link{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-family: Harrington Regular;
+    transition: transform 0.5s ease;
+}
+
+
+.nav-link:hover{
+    color: #021a54;
+    cursor: pointer;
+    transform: scale(1.1);
+    width: min-content;
+}
+
+
+.icon-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.icon-bg{
+    height: 50px;
+    width: 50px;
+    background-color: none;
+    padding: 10px;
+    border-radius: 50%;
+    border: 1px solid rgb(204, 204, 204);
+    text-align: center;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+
+.icon{
+    font-size: 23px;
+    color: white;
+    cursor: pointer;
+}
+
+.icon-bg:hover{
+    background-color: #e63946;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+}
+
+.cart-count{
+    position: absolute;
+    bottom: 35px;
+    right: 30px;
+    background-color: #021a54;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    color: white;
+}
+
+.nav-logo{
+    text-decoration: none;
+}
